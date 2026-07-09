@@ -1,28 +1,28 @@
 {
   "name": "@ai-native-solutions/fallgarden-mcp",
   "version": "1.0.0",
-  "description": "MCP stdio server exposing FallGarden SDK: markdown render, graph, backlinks, outgoing, full-text search, tag extraction. Vault held in-memory per session.",
-  "license": "MIT",
+  "description": "fallgarden MCP server · stdio wrapper around @ai-native-solutions/fallgarden-sdk",
   "type": "module",
+  "main": "src/index.js",
   "bin": {
-    "fallgarden-mcp": "bin/fallgarden-mcp.js"
+    "fallgarden-mcp": "src/index.js"
   },
-  "main": "src/server.js",
-  "files": ["src", "bin", "README.md", "LICENSE"],
-  "keywords": ["mcp", "model-context-protocol", "markdown", "wikilinks", "graph", "notes", "second-brain"],
-  "homepage": "https://github.com/sjgant80-hub/fallgarden-mcp",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["fallgarden", "mcp", "model-context-protocol", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sjgant80-hub/fallgarden-mcp"
+    "url": "https://github.com/sjgant80-hub/fallgarden-mcp.git"
   },
   "dependencies": {
-    "@ai-native-solutions/fallgarden-sdk": "^1.0.0",
-    "@modelcontextprotocol/sdk": "^1.0.0"
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/fallgarden-sdk": "^1.0.0"
   },
   "publishConfig": {
     "access": "public"
-  },
-  "scripts": {
-    "test": "node -e \"import('./src/server.js').then(m => console.log('mcp server module loads OK · tools:', m.TOOL_NAMES))\""
   }
 }
